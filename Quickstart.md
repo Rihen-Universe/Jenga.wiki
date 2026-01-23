@@ -5,7 +5,7 @@
 <hr>
 <h2>📋 Prérequis</h2>
 <ul>
-<li>✅ Jenga installé (<a href="https://claude.ai/chat/Installation">Guide d'Installation</a>)</li>
+<li>✅ Jenga installé (<a href="https://github.com/RihenUniverse/Jenga/wiki/Installation">Guide d'Installation</a>)</li>
 <li>✅ Compilateur C++ (GCC, Clang, ou MSVC)</li>
 <li>✅ Éditeur de texte</li>
 </ul>
@@ -123,10 +123,10 @@ Building project: App
 <hr>
 <h2>📖 Guides Détaillés</h2>
 <ul>
-<li><a href="https://claude.ai/chat/Tutorial-Part-1">📘 Tutoriel Partie 1 : Bases</a></li>
-<li><a href="https://claude.ai/chat/Project-Management">📦 Gestion des Projets</a></li>
-<li><a href="https://claude.ai/chat/Toolchains">🔨 Toolchains</a></li>
-<li><a href="https://claude.ai/chat/Unit-Testing">🧪 Tests Unitaires</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1">📘 Tutoriel Partie 1 : Bases</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Project-Management">📦 Gestion des Projets</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Toolchains">🔨 Toolchains</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Unit-Testing">🧪 Tests Unitaires</a></li>
 </ul>
 <hr>
 <h2>💡 Exemples Rapides</h2>
@@ -273,13 +273,13 @@ with project("App"):
 <h2>🎯 Prochaine Étape</h2>
 <p>Maintenant que vous maîtrisez les bases, explorez :</p>
 <ul>
-<li><a href="https://claude.ai/chat/Tutorial-Part-1">📘 Tutoriel Complet Partie 1</a></li>
-<li><a href="https://claude.ai/chat/First-Project">📦 Créer Votre Premier Projet</a></li>
-<li><a href="https://claude.ai/chat/Workspace-Configuration">🔨 Configuration Avancée</a></li>
-<li><a href="https://claude.ai/chat/Examples">📚 Galerie d'Exemples</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1">📘 Tutoriel Complet Partie 1</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/First-Project">📦 Créer Votre Premier Projet</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Workspace-Configuration">🔨 Configuration Avancée</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Examples">📚 Galerie d'Exemples</a></li>
 </ul>
 <hr>
-<p><strong>Besoin d'aide ?</strong> → <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a> | <a href="https://claude.ai/chat/FAQ">FAQ</a> | <a href="https://claude.ai/chat/API-Reference">API Reference</a></p></body></html><!--EndFragment-->
+<p><strong>Besoin d'aide ?</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting">Troubleshooting</a> | <a href="https://github.com/RihenUniverse/Jenga/wiki/FAQ">FAQ</a> | <a href="https://github.com/RihenUniverse/Jenga/wiki/API-Reference">API Reference</a></p></body></html><!--EndFragment-->
 </body>
 </html># 🚀 Guide de Démarrage Rapide
 
@@ -289,7 +289,7 @@ Créez votre première application avec Jenga en **5 minutes** !
 
 ## 📋 Prérequis
 
-- ✅ Jenga installé ([[Guide d'Installation](https://claude.ai/chat/Installation)](Installation))
+- ✅ Jenga installé ([[Guide d'Installation](https://github.com/RihenUniverse/Jenga/wiki/Installation)](Installation))
 - ✅ Compilateur C++ (GCC, Clang, ou MSVC)
 - ✅ Éditeur de texte
 
@@ -450,10 +450,10 @@ with workspace("MonProjet"):
 
 ## 📖 Guides Détaillés
 
-- [[📘 Tutoriel Partie 1 : Bases](https://claude.ai/chat/Tutorial-Part-1)](Tutorial-Part-1)
-- [[📦 Gestion des Projets](https://claude.ai/chat/Project-Management)](Project-Management)
-- [[🔨 Toolchains](https://claude.ai/chat/Toolchains)](Toolchains)
-- [[🧪 Tests Unitaires](https://claude.ai/chat/Unit-Testing)](Unit-Testing)
+- [[📘 Tutoriel Partie 1 : Bases](https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1)](Tutorial-Part-1)
+- [[📦 Gestion des Projets](https://github.com/RihenUniverse/Jenga/wiki/Project-Management)](Project-Management)
+- [[🔨 Toolchains](https://github.com/RihenUniverse/Jenga/wiki/Toolchains)](Toolchains)
+- [[🧪 Tests Unitaires](https://github.com/RihenUniverse/Jenga/wiki/Unit-Testing)](Unit-Testing)
 
 ---
 
@@ -642,11 +642,11 @@ with project("App"):
 
 Maintenant que vous maîtrisez les bases, explorez :
 
-- [[📘 Tutoriel Complet Partie 1](https://claude.ai/chat/Tutorial-Part-1)](Tutorial-Part-1)
-- [[📦 Créer Votre Premier Projet](https://claude.ai/chat/First-Project)](First-Project)
-- [[🔨 Configuration Avancée](https://claude.ai/chat/Workspace-Configuration)](Workspace-Configuration)
-- [[📚 Galerie d'Exemples](https://claude.ai/chat/Examples)](Examples)
+- [[📘 Tutoriel Complet Partie 1](https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1)](Tutorial-Part-1)
+- [[📦 Créer Votre Premier Projet](https://github.com/RihenUniverse/Jenga/wiki/First-Project)](First-Project)
+- [[🔨 Configuration Avancée](https://github.com/RihenUniverse/Jenga/wiki/Workspace-Configuration)](Workspace-Configuration)
+- [[📚 Galerie d'Exemples](https://github.com/RihenUniverse/Jenga/wiki/Examples)](Examples)
 
 ---
 
-**Besoin d'aide ?** → [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) | [[FAQ](https://claude.ai/chat/FAQ)](FAQ) | [[API Reference](https://claude.ai/chat/API-Reference)](API-Reference)
+**Besoin d'aide ?** → [[Troubleshooting](https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting)](Troubleshooting) | [[FAQ](https://github.com/RihenUniverse/Jenga/wiki/FAQ)](FAQ) | [[API Reference](https://github.com/RihenUniverse/Jenga/wiki/API-Reference)](API-Reference)
