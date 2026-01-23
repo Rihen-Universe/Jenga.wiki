@@ -351,12 +351,12 @@ EMSDK | Emscripten SDK path | /opt/emsdk
 <h2>✅ Prochaines Étapes</h2>
 <p>Installation terminée ? Consultez :</p>
 <ul>
-<li><a href="https://claude.ai/chat/Quickstart">🚀 Guide de Démarrage Rapide</a></li>
-<li><a href="https://claude.ai/chat/First-Project">📖 Créer Votre Premier Projet</a></li>
-<li><a href="https://claude.ai/chat/Tutorial-Part-1">📚 Tutoriel Partie 1</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Quickstart">🚀 Guide de Démarrage Rapide</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/First-Project">📖 Créer Votre Premier Projet</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1">📚 Tutoriel Partie 1</a></li>
 </ul>
 <hr>
-<p><strong>Besoin d'aide ?</strong> → <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a> | <a href="https://claude.ai/chat/FAQ">FAQ</a></p></body></html><!--EndFragment-->
+<p><strong>Besoin d'aide ?</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting">Troubleshooting</a> | <a href="https://github.com/RihenUniverse/Jenga/wiki/FAQ">FAQ</a></p></body></html><!--EndFragment-->
 </body>
 </html># 💾 Installation de Jenga Build System
 
@@ -801,10 +801,10 @@ Créer `~/.jenga/config.json` :
 
 Installation terminée ? Consultez :
 
-- [[🚀 Guide de Démarrage Rapide](https://claude.ai/chat/Quickstart)](Quickstart)
-- [[📖 Créer Votre Premier Projet](https://claude.ai/chat/First-Project)](First-Project)
-- [[📚 Tutoriel Partie 1](https://claude.ai/chat/Tutorial-Part-1)](Tutorial-Part-1)
+- [[🚀 Guide de Démarrage Rapide](https://github.com/RihenUniverse/Jenga/wiki/Quickstart)](Quickstart)
+- [[📖 Créer Votre Premier Projet](https://github.com/RihenUniverse/Jenga/wiki/First-Project)](First-Project)
+- [[📚 Tutoriel Partie 1](https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1)](Tutorial-Part-1)
 
 ---
 
-**Besoin d'aide ?** → [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) | [[FAQ](https://claude.ai/chat/FAQ)](FAQ)
+**Besoin d'aide ?** → [[Troubleshooting](https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting)](Troubleshooting) | [[FAQ](https://github.com/RihenUniverse/Jenga/wiki/FAQ)](FAQ)
