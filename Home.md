@@ -10,10 +10,10 @@
 <hr>
 <h2>🚀 Démarrage Rapide</h2>
 <ul>
-<li><strong>Nouveau sur Jenga ?</strong> → <a href="https://claude.ai/chat/Quickstart">Guide de Démarrage Rapide</a></li>
-<li><strong>Installation</strong> → <a href="https://claude.ai/chat/Installation">Guide d'Installation</a></li>
-<li><strong>Premier Projet</strong> → <a href="https://claude.ai/chat/First-Project">Créer Votre Premier Projet</a></li>
-<li><strong>Exemples</strong> → <a href="https://claude.ai/chat/Examples">Galerie d'Exemples</a></li>
+<li><strong>Nouveau sur Jenga ?</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Quickstart">Guide de Démarrage Rapide</a></li>
+<li><strong>Installation</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Installation">Guide d'Installation</a></li>
+<li><strong>Premier Projet</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/First-Project">Créer Votre Premier Projet</a></li>
+<li><strong>Exemples</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Examples">Galerie d'Exemples</a></li>
 </ul>
 <hr>
 <h2>📖 Documentation Principale</h2>
@@ -30,18 +30,18 @@ Page | Description | Niveau
 <h2>🎯 Navigation Rapide par Cas d'Usage</h2>
 <h3>"Je veux..."</h3>
 <ul>
-<li><strong>...créer un projet simple</strong> → <a href="https://claude.ai/chat/First-Project">Premier Projet</a></li>
-<li><strong>...compiler avec MSVC</strong> → <a href="https://claude.ai/chat/Windows-Build#msvc">Windows MSVC</a></li>
-<li><strong>...faire du cross-compilation</strong> → <a href="https://claude.ai/chat/Toolchains#cross-compilation">Toolchains</a></li>
-<li><strong>...créer une app Android</strong> → <a href="https://claude.ai/chat/Android-Build">Android Build</a></li>
-<li><strong>...créer une app iOS</strong> → <a href="https://claude.ai/chat/iOS-Build">iOS Build</a></li>
-<li><strong>...compiler pour le web</strong> → <a href="https://claude.ai/chat/Emscripten-Build">Emscripten</a></li>
-<li><strong>...ajouter des tests</strong> → <a href="https://claude.ai/chat/Unit-Testing">Unit Testing</a></li>
-<li><strong>...créer un APK</strong> → <a href="https://claude.ai/chat/Android-Packaging">Android Packaging</a></li>
-<li><strong>...signer mon app</strong> → <a href="https://claude.ai/chat/App-Signing">App Signing</a></li>
-<li><strong>...inclure une bibliothèque</strong> → <a href="https://claude.ai/chat/External-Projects">Projets Externes</a></li>
-<li><strong>...optimiser le build</strong> → <a href="https://claude.ai/chat/Performance-Optimization">Performance</a></li>
-<li><strong>...résoudre un problème</strong> → <a href="https://claude.ai/chat/Troubleshooting">Troubleshooting</a></li>
+<li><strong>...créer un projet simple</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/First-Project">Premier Projet</a></li>
+<li><strong>...compiler avec MSVC</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Windows-Build#msvc">Windows MSVC</a></li>
+<li><strong>...faire du cross-compilation</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Toolchains#cross-compilation">Toolchains</a></li>
+<li><strong>...créer une app Android</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Android-Build">Android Build</a></li>
+<li><strong>...créer une app iOS</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/iOS-Build">iOS Build</a></li>
+<li><strong>...compiler pour le web</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Emscripten-Build">Emscripten</a></li>
+<li><strong>...ajouter des tests</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Unit-Testing">Unit Testing</a></li>
+<li><strong>...créer un APK</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Android-Packaging">Android Packaging</a></li>
+<li><strong>...signer mon app</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/App-Signing">App Signing</a></li>
+<li><strong>...inclure une bibliothèque</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/External-Projects">Projets Externes</a></li>
+<li><strong>...optimiser le build</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Performance-Optimization">Performance</a></li>
+<li><strong>...résoudre un problème</strong> → <a href="https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting">Troubleshooting</a></li>
 </ul>
 <hr>
 <h2>📊 Statistiques du Projet</h2>
@@ -59,16 +59,16 @@ Page | Description | Niveau
 <h2>🤝 Contribution</h2>
 <p>Intéressé par contribuer ? Consultez :</p>
 <ul>
-<li><a href="https://claude.ai/chat/Contributing">Guide de Contribution</a></li>
-<li><a href="https://claude.ai/chat/Code-of-Conduct">Code de Conduite</a></li>
-<li><a href="https://claude.ai/chat/Architecture">Architecture Interne</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Contributing">Guide de Contribution</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Code-of-Conduct">Code de Conduite</a></li>
+<li><a href="https://github.com/RihenUniverse/Jenga/wiki/Architecture">Architecture Interne</a></li>
 </ul>
 <hr>
 <h2>📞 Support et Communauté</h2>
 <ul>
 <li><strong>GitHub Issues</strong> : <a href="https://github.com/votre-repo/jenga/issues">Report a bug</a></li>
 <li><strong>Discussions</strong> : <a href="https://github.com/votre-repo/jenga/discussions">GitHub Discussions</a></li>
-<li><strong>Discord</strong> : <a href="https://claude.ai/chat/683520f1-dcc3-4ef0-96d5-b582275576b4#">Join our community</a></li>
+<li><strong>Discord</strong> : <a href="https://github.com/RihenUniverse/Jenga/wiki/683520f1-dcc3-4ef0-96d5-b582275576b4#">Join our community</a></li>
 </ul>
 <hr>
 <h2>📜 License</h2>
@@ -91,10 +91,10 @@ Bienvenue sur le wiki officiel de **Jenga Build System** - un système de build 
 
 ## 🚀 Démarrage Rapide
 
-- **Nouveau sur Jenga ?** → [[Guide de Démarrage Rapide](https://claude.ai/chat/Quickstart)](Quickstart)
-- **Installation** → [[Guide d'Installation](https://claude.ai/chat/Installation)](Installation)
-- **Premier Projet** → [[Créer Votre Premier Projet](https://claude.ai/chat/First-Project)](First-Project)
-- **Exemples** → [[Galerie d'Exemples](https://claude.ai/chat/Examples)](Examples)
+- **Nouveau sur Jenga ?** → [[Guide de Démarrage Rapide](https://github.com/RihenUniverse/Jenga/wiki/Quickstart)](Quickstart)
+- **Installation** → [[Guide d'Installation](https://github.com/RihenUniverse/Jenga/wiki/Installation)](Installation)
+- **Premier Projet** → [[Créer Votre Premier Projet](https://github.com/RihenUniverse/Jenga/wiki/First-Project)](First-Project)
+- **Exemples** → [[Galerie d'Exemples](https://github.com/RihenUniverse/Jenga/wiki/Examples)](Examples)
 
 ---
 
@@ -104,85 +104,85 @@ Bienvenue sur le wiki officiel de **Jenga Build System** - un système de build 
 
 | Page | Description | Niveau |
 |------|-------------|--------|
-| [[📘 Tutoriel Partie 1: Bases](https://claude.ai/chat/Tutorial-Part-1)](Tutorial-Part-1) | Workspace, Projets, Configurations | Débutant |
-| [[📘 Tutoriel Partie 2: Avancé](https://claude.ai/chat/Tutorial-Part-2)](Tutorial-Part-2) | Toolchains, Filters, Variables | Intermédiaire |
-| [[📘 Tutoriel Partie 3: Expert](https://claude.ai/chat/Tutorial-Part-3)](Tutorial-Part-3) | Inclusion, Tests, Packaging | Avancé |
+| [[📘 Tutoriel Partie 1: Bases](https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-1)](Tutorial-Part-1) | Workspace, Projets, Configurations | Débutant |
+| [[📘 Tutoriel Partie 2: Avancé](https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-2)](Tutorial-Part-2) | Toolchains, Filters, Variables | Intermédiaire |
+| [[📘 Tutoriel Partie 3: Expert](https://github.com/RihenUniverse/Jenga/wiki/Tutorial-Part-3)](Tutorial-Part-3) | Inclusion, Tests, Packaging | Avancé |
 
 ### 🔧 Configuration et Utilisation
 
 | Page | Description |
 |------|-------------|
-| [[⚙️ Configuration du Workspace](https://claude.ai/chat/Workspace-Configuration)](Workspace-Configuration) | Tout sur les workspaces |
-| [[📦 Gestion des Projets](https://claude.ai/chat/Project-Management)](Project-Management) | Créer et configurer des projets |
-| [[🔨 Toolchains et Compilateurs](https://claude.ai/chat/Toolchains)](Toolchains) | GCC, Clang, MSVC, Cross-compilation |
-| [[🎯 Filters et Configurations](https://claude.ai/chat/Filters-Configurations)](Filters-Configurations) | Debug/Release, Plateformes |
-| [[📂 Gestion des Fichiers](https://claude.ai/chat/File-Management)](File-Management) | Files, includes, links |
-| [[🔗 Dépendances](https://claude.ai/chat/Dependencies)](Dependencies) | Liens entre projets |
+| [[⚙️ Configuration du Workspace](https://github.com/RihenUniverse/Jenga/wiki/Workspace-Configuration)](Workspace-Configuration) | Tout sur les workspaces |
+| [[📦 Gestion des Projets](https://github.com/RihenUniverse/Jenga/wiki/Project-Management)](Project-Management) | Créer et configurer des projets |
+| [[🔨 Toolchains et Compilateurs](https://github.com/RihenUniverse/Jenga/wiki/Toolchains)](Toolchains) | GCC, Clang, MSVC, Cross-compilation |
+| [[🎯 Filters et Configurations](https://github.com/RihenUniverse/Jenga/wiki/Filters-Configurations)](Filters-Configurations) | Debug/Release, Plateformes |
+| [[📂 Gestion des Fichiers](https://github.com/RihenUniverse/Jenga/wiki/File-Management)](File-Management) | Files, includes, links |
+| [[🔗 Dépendances](https://github.com/RihenUniverse/Jenga/wiki/Dependencies)](Dependencies) | Liens entre projets |
 
 ### 🌍 Multi-Plateforme
 
 | Page | Description |
 |------|-------------|
-| [[🪟 Windows (MSVC, MinGW)](https://claude.ai/chat/Windows-Build)](Windows-Build) | Build Windows natif |
-| [[🐧 Linux (GCC, Clang)](https://claude.ai/chat/Linux-Build)](Linux-Build) | Build Linux |
-| [[🍎 macOS](https://claude.ai/chat/macOS-Build)](macOS-Build) | Build macOS |
-| [[🤖 Android (NDK)](https://claude.ai/chat/Android-Build)](Android-Build) | Applications Android natives |
-| [[📱 iOS](https://claude.ai/chat/iOS-Build)](iOS-Build) | Applications iOS |
-| [[🌐 Web (Emscripten)](https://claude.ai/chat/Emscripten-Build)](Emscripten-Build) | WebAssembly |
+| [[🪟 Windows (MSVC, MinGW)](https://github.com/RihenUniverse/Jenga/wiki/Windows-Build)](Windows-Build) | Build Windows natif |
+| [[🐧 Linux (GCC, Clang)](https://github.com/RihenUniverse/Jenga/wiki/Linux-Build)](Linux-Build) | Build Linux |
+| [[🍎 macOS](https://github.com/RihenUniverse/Jenga/wiki/macOS-Build)](macOS-Build) | Build macOS |
+| [[🤖 Android (NDK)](https://github.com/RihenUniverse/Jenga/wiki/Android-Build)](Android-Build) | Applications Android natives |
+| [[📱 iOS](https://github.com/RihenUniverse/Jenga/wiki/iOS-Build)](iOS-Build) | Applications iOS |
+| [[🌐 Web (Emscripten)](https://github.com/RihenUniverse/Jenga/wiki/Emscripten-Build)](Emscripten-Build) | WebAssembly |
 
 ### 🧪 Tests et Qualité
 
 | Page | Description |
 |------|-------------|
-| [[✅ Framework de Tests Unitest](https://claude.ai/chat/Unit-Testing)](Unit-Testing) | Tests unitaires intégrés |
-| [[🎯 Tests Automatisés](https://claude.ai/chat/Automated-Testing)](Automated-Testing) | CI/CD, tests en batch |
-| [[📊 Benchmarking](https://claude.ai/chat/Benchmarking)](Benchmarking) | Tests de performance |
-| [[🔍 Profiling](https://claude.ai/chat/Profiling)](Profiling) | Analyse de performance |
+| [[✅ Framework de Tests Unitest](https://github.com/RihenUniverse/Jenga/wiki/Unit-Testing)](Unit-Testing) | Tests unitaires intégrés |
+| [[🎯 Tests Automatisés](https://github.com/RihenUniverse/Jenga/wiki/Automated-Testing)](Automated-Testing) | CI/CD, tests en batch |
+| [[📊 Benchmarking](https://github.com/RihenUniverse/Jenga/wiki/Benchmarking)](Benchmarking) | Tests de performance |
+| [[🔍 Profiling](https://github.com/RihenUniverse/Jenga/wiki/Profiling)](Profiling) | Analyse de performance |
 
 ### 📦 Distribution
 
 | Page | Description |
 |------|-------------|
-| [[📱 Packaging Android (APK/AAB)](https://claude.ai/chat/Android-Packaging)](Android-Packaging) | Création d'APK et AAB |
-| [[🍎 Packaging iOS (IPA)](https://claude.ai/chat/iOS-Packaging)](iOS-Packaging) | Création d'IPA |
-| [[💾 Packaging Desktop](https://claude.ai/chat/Desktop-Packaging)](Desktop-Packaging) | ZIP, DMG, installeurs |
-| [[✍️ Signature d'Applications](https://claude.ai/chat/App-Signing)](App-Signing) | Keystores et certificats |
+| [[📱 Packaging Android (APK/AAB)](https://github.com/RihenUniverse/Jenga/wiki/Android-Packaging)](Android-Packaging) | Création d'APK et AAB |
+| [[🍎 Packaging iOS (IPA)](https://github.com/RihenUniverse/Jenga/wiki/iOS-Packaging)](iOS-Packaging) | Création d'IPA |
+| [[💾 Packaging Desktop](https://github.com/RihenUniverse/Jenga/wiki/Desktop-Packaging)](Desktop-Packaging) | ZIP, DMG, installeurs |
+| [[✍️ Signature d'Applications](https://github.com/RihenUniverse/Jenga/wiki/App-Signing)](App-Signing) | Keystores et certificats |
 
 ### 🔌 Intégration
 
 | Page | Description |
 |------|-------------|
-| [[📚 Projets Externes](https://claude.ai/chat/External-Projects)](External-Projects) | Inclusion et réutilisation |
-| [[🔧 Bibliothèques Tierces](https://claude.ai/chat/Third-Party-Libraries)](Third-Party-Libraries) | Intégrer des libs externes |
-| [[🎨 IDE Integration](https://claude.ai/chat/IDE-Integration)](IDE-Integration) | Visual Studio, VS Code, CLion |
-| [[🤖 CI/CD](https://claude.ai/chat/CI-CD-Integration)](CI-CD-Integration) | GitHub Actions, GitLab CI |
+| [[📚 Projets Externes](https://github.com/RihenUniverse/Jenga/wiki/External-Projects)](External-Projects) | Inclusion et réutilisation |
+| [[🔧 Bibliothèques Tierces](https://github.com/RihenUniverse/Jenga/wiki/Third-Party-Libraries)](Third-Party-Libraries) | Intégrer des libs externes |
+| [[🎨 IDE Integration](https://github.com/RihenUniverse/Jenga/wiki/IDE-Integration)](IDE-Integration) | Visual Studio, VS Code, CLion |
+| [[🤖 CI/CD](https://github.com/RihenUniverse/Jenga/wiki/CI-CD-Integration)](CI-CD-Integration) | GitHub Actions, GitLab CI |
 
 ### 📖 Référence API
 
 | Page | Description |
 |------|-------------|
-| [[📚 Référence API Complète](https://claude.ai/chat/API-Reference)](API-Reference) | Toutes les fonctions API |
-| [[🔤 Variables Intégrées](https://claude.ai/chat/Built-in-Variables)](Built-in-Variables) | %{cfg.*}, %{wks.*}, etc. |
-| [[🛠️ Commandes CLI](https://claude.ai/chat/CLI-Commands)](CLI-Commands) | jenga build, clean, package, etc. |
-| [[⚙️ Options de Configuration](https://claude.ai/chat/Configuration-Options)](Configuration-Options) | Toutes les options disponibles |
+| [[📚 Référence API Complète](https://github.com/RihenUniverse/Jenga/wiki/API-Reference)](API-Reference) | Toutes les fonctions API |
+| [[🔤 Variables Intégrées](https://github.com/RihenUniverse/Jenga/wiki/Built-in-Variables)](Built-in-Variables) | %{cfg.*}, %{wks.*}, etc. |
+| [[🛠️ Commandes CLI](https://github.com/RihenUniverse/Jenga/wiki/CLI-Commands)](CLI-Commands) | jenga build, clean, package, etc. |
+| [[⚙️ Options de Configuration](https://github.com/RihenUniverse/Jenga/wiki/Configuration-Options)](Configuration-Options) | Toutes les options disponibles |
 
 ### 🏗️ Architecture et Avancé
 
 | Page | Description |
 |------|-------------|
-| [[🏛️ Architecture du Système](https://claude.ai/chat/Architecture)](Architecture) | Comment Jenga fonctionne |
-| [[🔌 Système de Plugins](https://claude.ai/chat/Plugin-System)](Plugin-System) | Créer des extensions |
-| [[🎨 Création de Skills](https://claude.ai/chat/Custom-Skills)](Custom-Skills) | Skills personnalisés |
-| [[⚡ Optimisation](https://claude.ai/chat/Performance-Optimization)](Performance-Optimization) | Build plus rapide |
+| [[🏛️ Architecture du Système](https://github.com/RihenUniverse/Jenga/wiki/Architecture)](Architecture) | Comment Jenga fonctionne |
+| [[🔌 Système de Plugins](https://github.com/RihenUniverse/Jenga/wiki/Plugin-System)](Plugin-System) | Créer des extensions |
+| [[🎨 Création de Skills](https://github.com/RihenUniverse/Jenga/wiki/Custom-Skills)](Custom-Skills) | Skills personnalisés |
+| [[⚡ Optimisation](https://github.com/RihenUniverse/Jenga/wiki/Performance-Optimization)](Performance-Optimization) | Build plus rapide |
 
 ### 🆘 Support
 
 | Page | Description |
 |------|-------------|
-| [[🐛 Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting) | Solutions aux problèmes courants |
-| [[❓ FAQ](https://claude.ai/chat/FAQ)](FAQ) | Questions fréquentes |
-| [[🔄 Migration](https://claude.ai/chat/Migration-Guide)](Migration-Guide) | Migrer depuis CMake/Premake |
-| [[📝 Changelog](https://claude.ai/chat/Changelog)](Changelog) | Historique des versions |
+| [[🐛 Troubleshooting](https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting)](Troubleshooting) | Solutions aux problèmes courants |
+| [[❓ FAQ](https://github.com/RihenUniverse/Jenga/wiki/FAQ)](FAQ) | Questions fréquentes |
+| [[🔄 Migration](https://github.com/RihenUniverse/Jenga/wiki/Migration-Guide)](Migration-Guide) | Migrer depuis CMake/Premake |
+| [[📝 Changelog](https://github.com/RihenUniverse/Jenga/wiki/Changelog)](Changelog) | Historique des versions |
 
 ---
 
@@ -190,18 +190,18 @@ Bienvenue sur le wiki officiel de **Jenga Build System** - un système de build 
 
 ### "Je veux..."
 
-- **...créer un projet simple** → [[Premier Projet](https://claude.ai/chat/First-Project)](First-Project)
-- **...compiler avec MSVC** → [[Windows MSVC](https://claude.ai/chat/Windows-Build#msvc)](Windows-Build#msvc)
-- **...faire du cross-compilation** → [[Toolchains](https://claude.ai/chat/Toolchains#cross-compilation)](Toolchains#cross-compilation)
-- **...créer une app Android** → [[Android Build](https://claude.ai/chat/Android-Build)](Android-Build)
-- **...créer une app iOS** → [[iOS Build](https://claude.ai/chat/iOS-Build)](iOS-Build)
-- **...compiler pour le web** → [[Emscripten](https://claude.ai/chat/Emscripten-Build)](Emscripten-Build)
-- **...ajouter des tests** → [[Unit Testing](https://claude.ai/chat/Unit-Testing)](Unit-Testing)
-- **...créer un APK** → [[Android Packaging](https://claude.ai/chat/Android-Packaging)](Android-Packaging)
-- **...signer mon app** → [[App Signing](https://claude.ai/chat/App-Signing)](App-Signing)
-- **...inclure une bibliothèque** → [[Projets Externes](https://claude.ai/chat/External-Projects)](External-Projects)
-- **...optimiser le build** → [[Performance](https://claude.ai/chat/Performance-Optimization)](Performance-Optimization)
-- **...résoudre un problème** → [[Troubleshooting](https://claude.ai/chat/Troubleshooting)](Troubleshooting)
+- **...créer un projet simple** → [[Premier Projet](https://github.com/RihenUniverse/Jenga/wiki/First-Project)](First-Project)
+- **...compiler avec MSVC** → [[Windows MSVC](https://github.com/RihenUniverse/Jenga/wiki/Windows-Build#msvc)](Windows-Build#msvc)
+- **...faire du cross-compilation** → [[Toolchains](https://github.com/RihenUniverse/Jenga/wiki/Toolchains#cross-compilation)](Toolchains#cross-compilation)
+- **...créer une app Android** → [[Android Build](https://github.com/RihenUniverse/Jenga/wiki/Android-Build)](Android-Build)
+- **...créer une app iOS** → [[iOS Build](https://github.com/RihenUniverse/Jenga/wiki/iOS-Build)](iOS-Build)
+- **...compiler pour le web** → [[Emscripten](https://github.com/RihenUniverse/Jenga/wiki/Emscripten-Build)](Emscripten-Build)
+- **...ajouter des tests** → [[Unit Testing](https://github.com/RihenUniverse/Jenga/wiki/Unit-Testing)](Unit-Testing)
+- **...créer un APK** → [[Android Packaging](https://github.com/RihenUniverse/Jenga/wiki/Android-Packaging)](Android-Packaging)
+- **...signer mon app** → [[App Signing](https://github.com/RihenUniverse/Jenga/wiki/App-Signing)](App-Signing)
+- **...inclure une bibliothèque** → [[Projets Externes](https://github.com/RihenUniverse/Jenga/wiki/External-Projects)](External-Projects)
+- **...optimiser le build** → [[Performance](https://github.com/RihenUniverse/Jenga/wiki/Performance-Optimization)](Performance-Optimization)
+- **...résoudre un problème** → [[Troubleshooting](https://github.com/RihenUniverse/Jenga/wiki/Troubleshooting)](Troubleshooting)
 
 ---
 
@@ -221,9 +221,9 @@ Bienvenue sur le wiki officiel de **Jenga Build System** - un système de build 
 ## 🤝 Contribution
 
 Intéressé par contribuer ? Consultez :
-- [[Guide de Contribution](https://claude.ai/chat/Contributing)](Contributing)
-- [[Code de Conduite](https://claude.ai/chat/Code-of-Conduct)](Code-of-Conduct)
-- [[Architecture Interne](https://claude.ai/chat/Architecture)](Architecture)
+- [[Guide de Contribution](https://github.com/RihenUniverse/Jenga/wiki/Contributing)](Contributing)
+- [[Code de Conduite](https://github.com/RihenUniverse/Jenga/wiki/Code-of-Conduct)](Code-of-Conduct)
+- [[Architecture Interne](https://github.com/RihenUniverse/Jenga/wiki/Architecture)](Architecture)
 
 ---
 
@@ -231,7 +231,7 @@ Intéressé par contribuer ? Consultez :
 
 - **GitHub Issues** : [[Report a bug](https://github.com/votre-repo/jenga/issues)](https://github.com/votre-repo/jenga/issues)
 - **Discussions** : [[GitHub Discussions](https://github.com/votre-repo/jenga/discussions)](https://github.com/votre-repo/jenga/discussions)
-- **Discord** : [[Join our community](https://claude.ai/chat/683520f1-dcc3-4ef0-96d5-b582275576b4#)](#)
+- **Discord** : [[Join our community](https://github.com/RihenUniverse/Jenga/wiki/683520f1-dcc3-4ef0-96d5-b582275576b4#)](#)
 
 ---
 
