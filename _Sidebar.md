@@ -1,59 +1,79 @@
-# Wiki Jenga Build System
+**[Home](Home)**
 
-## Getting Started
-- [Home](Home.md)
-- [Installation](Installation.md)
-- [Quick Start Tutorial](Quick-Start-Tutorial.md)
-- [Premier Workspace](Premier-Workspace.md)
+### Démarrage
+* [Installation](Installation)
+* [Premier Workspace](Premier-Workspace)
+* [Quick Start](Quick-Start-Tutorial)
 
-## Core Concepts
-- [Workspace Configuration](Workspace-Configuration.md)
-- [Project Configuration](Project-Configuration.md)
-- [Commandes CLI](Commandes-CLI.md)
-- [DSL Reference](DSL-Reference.md)
+### Configuration
+* [Workspace](Workspace-Configuration)
+* [Projects](Project-Configuration)
+* [Commandes CLI](Commandes-CLI)
+* [DSL Reference](DSL-Reference)
 
-## Advanced Topics
-- [Toolchains et Cross-Compilation](Toolchains-et-Cross-Compilation.md)
-- [Toolchains et Sysroots](Toolchains-et-Sysroots.md)
-- [External Project Integration](External-Project-Integration.md)
-- [Tests Unitest](Tests-Unitest.md)
+### Avancé
+* [Toolchains et Cross-Compilation](Toolchains-et-Cross-Compilation)
+* [Toolchains et Sysroots](Toolchains-et-Sysroots)
+* [External Projects](External-Project-Integration)
+* [Tests Unitest](Tests-Unitest)
 
-## Platform-Specific Development
-- [Windows Development](Platform-Windows.md)
-- [Linux Development](Platform-Linux.md)
-- [macOS Development](Platform-macOS.md)
-- [Android Development](Platform-Android.md)
-- [iOS Development](Platform-iOS.md)
-- [WebAssembly Development](Platform-Web.md)
+### Plateformes
+* [Windows](Platform-Windows)
+* [Linux](Platform-Linux)
+* [macOS](Platform-macOS)
+* [Android](Platform-Android)
+* [iOS](Platform-iOS)
+* [WebAssembly](Platform-Web)
 
-## Tools & Workflows
-- [Documentation Automatique](Documentation-Automatique.md)
-- [Project Creation & File Management](Project-Creation.md)
-- [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication.md)
-- [Testing and Quality](Testing-Quality.md)
+### Outils
+* [Documentation Automatique](Documentation-Automatique)
+* [Project Creation](Project-Creation)
+* [Packaging & Déploiement](Packaging-Deploiement-Publication)
+* [Testing & Quality](Testing-Quality)
 
-## Examples
-- [Example Projects Overview](Examples-Overview.md)
-- [Hello Console](Example-01-Hello-Console.md)
-- [Static Library](Example-02-Static-Library.md)
-- [Unit Tests](Example-04-Unit-Tests.md)
-- [Android NDK](Example-05-Android-NDK.md)
-- [WebAssembly](Example-07-Web-WASM.md)
-- [Cross-Compilation](Example-14-Cross-Compile.md)
+### Exemples
+* [Overview](Examples-Overview)
+* [Hello Console](Example-01-Hello-Console)
+* [Static Library](Example-02-Static-Library)
+* [Unit Tests](Example-04-Unit-Tests)
+* [Android NDK](Example-05-Android-NDK)
+* [WebAssembly](Example-07-Web-WASM)
 
-## Reference
-- [DSL Function Reference](DSL-Function-Reference.md)
-- [Build Commands Reference](Build-Commands-Reference.md)
-- [Platform Support Matrix](Platform-Support-Matrix.md)
-- [Compiler Flags Reference](Compiler-Flags-Reference.md)
+### Référence
+* [DSL Functions](DSL-Function-Reference)
+* [Build Commands](Build-Commands-Reference)
+* [Platform Support](Platform-Support-Matrix)
+* [Compiler Flags](Compiler-Flags-Reference)
 
-## Troubleshooting & Best Practices
-- [FAQ / Dépannage](FAQ-Depannage.md)
-- [Common Build Errors](Common-Build-Errors.md)
-- [Best Practices](Best-Practices.md)
-- [Performance Optimization](Performance-Optimization.md)
+### Support
+* [FAQ / Dépannage](FAQ-Depannage)
+* [Build Errors](Common-Build-Errors)
+* [Best Practices](Best-Practices)
 
-## Contributing
-- [Developer Guide](Developer-Guide.md)
-- [Contributing Guidelines](Contributing.md)
-- [Repository Structure](Repository-Structure.md)
+### Contribuer
+* [Developer Guide](Developer-Guide)
+* [Contributing](Contributing)
+```
+
+**Vérifications importantes :**
+
+1. ✅ **Pas d'extension `.md`** dans les liens
+2. ✅ **Pas de `/` ou de chemin relatif** (ex: pas de `./Home` ou `/wiki/Home`)
+3. ✅ **Tirets au lieu d'espaces** dans les noms de pages (ex: `Premier-Workspace`)
+4. ✅ **Syntaxe Markdown standard** : `[Texte](Nom-De-Page)`
+
+**Si le problème persiste, vérifiez :**
+
+1. **Les noms de vos pages wiki** doivent correspondre EXACTEMENT aux liens (sensible à la casse)
+2. **Créez les pages manquantes** : Si une page n'existe pas, GitHub peut ouvrir l'éditeur ou télécharger un fichier
+3. **Testez un lien simple** : Créez d'abord une page "Test" et un lien `[Test](Test)` pour vérifier
+
+**Structure typique du wiki GitHub :**
+```
+wiki/
+├── _Sidebar.md          (ce fichier)
+├── Home.md              (page d'accueil)
+├── Installation.md
+├── Premier-Workspace.md
+├── Commandes-CLI.md
+└── etc.
