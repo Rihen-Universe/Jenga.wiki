@@ -15,12 +15,12 @@ Jenga est un système de build moderne et multi-plateforme pour les projets nati
 
 ## Liens rapides
 
-- [Installation](Installation.md)
-- [Premier Workspace](Premier-Workspace.md)
-- [Commandes CLI](Commandes-CLI.md)
-- [Référence DSL](DSL-Reference.md)
-- [Toolchains et Sysroots](Toolchains-et-Sysroots.md)
-- [Tests Unitest](Tests-Unitest.md)
-- [Documentation Automatique](Documentation-Automatique.md)
-- [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication.md)
-- [FAQ / Dépannage](FAQ-Depannage.md)
+- [Installation](Installation)
+- [Premier Workspace](Premier-Workspace)
+- [Commandes CLI](Commandes-CLI)
+- [Référence DSL](DSL-Reference)
+- [Toolchains et Sysroots](Toolchains-et-Sysroots)
+- [Tests Unitest](Tests-Unitest)
+- [Documentation Automatique](Documentation-Automatique)
+- [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication)
+- [FAQ / Dépannage](FAQ-Depannage)
