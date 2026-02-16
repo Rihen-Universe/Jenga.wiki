@@ -54,26 +54,3 @@
 * [Developer Guide](Developer-Guide)
 * [Contributing](Contributing)
 ```
-
-**Vérifications importantes :**
-
-1. ✅ **Pas d'extension `.md`** dans les liens
-2. ✅ **Pas de `/` ou de chemin relatif** (ex: pas de `./Home` ou `/wiki/Home`)
-3. ✅ **Tirets au lieu d'espaces** dans les noms de pages (ex: `Premier-Workspace`)
-4. ✅ **Syntaxe Markdown standard** : `[Texte](Nom-De-Page)`
-
-**Si le problème persiste, vérifiez :**
-
-1. **Les noms de vos pages wiki** doivent correspondre EXACTEMENT aux liens (sensible à la casse)
-2. **Créez les pages manquantes** : Si une page n'existe pas, GitHub peut ouvrir l'éditeur ou télécharger un fichier
-3. **Testez un lien simple** : Créez d'abord une page "Test" et un lien `[Test](Test)` pour vérifier
-
-**Structure typique du wiki GitHub :**
-```
-wiki/
-├── _Sidebar.md          (ce fichier)
-├── Home.md              (page d'accueil)
-├── Installation.md
-├── Premier-Workspace.md
-├── Commandes-CLI.md
-└── etc.
