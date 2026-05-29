@@ -1,79 +1,147 @@
-## Documentation-Automatique
+# Documentation Automatique / Automatic Documentation
 
-# Génération automatique de documentation
+**Langues / Languages :** [Français](#français) · [English](#english)
 
-Jenga peut extraire la documentation directement depuis les commentaires de votre code source et générer une documentation au format Markdown (HTML/PDF à venir).
+---
 
-## Commande `jenga docs`
+## Français
+
+La commande `jenga docs` extrait une documentation API à partir du code C/C++
+(signatures + commentaires de style Doxygen).
+
+### Commandes principales
 
 ```bash
-jenga docs extract [options]
+jenga docs extract
+jenga docs extract --project MonProjet --include-private --verbose
+jenga docs list
+jenga docs stats
+jenga docs clean
 ```
 
-Options principales :
-- `--project <nom>` : ne documenter qu'un projet spécifique
-- `--output <dossier>` : dossier de sortie (défaut : `docs/`)
-- `--format markdown|html|pdf|all` : format de sortie (actuellement seul markdown est pleinement implémenté)
-- `--include-private` : inclure les membres privés
-- `--verbose` : afficher les fichiers traités
+### Éléments extraits
 
-Autres sous-commandes :
-- `jenga docs stats` : statistiques sur la documentation
-- `jenga docs list` : lister les éléments documentés
-- `jenga docs clean` : nettoyer les fichiers générés
+Classes, structures, énumérations, unions, fonctions, méthodes, variables,
+macros — avec leurs paramètres, types de retour, exceptions et modificateurs
+(`const`, `static`, `virtual`, `override`, `inline`, `constexpr`, `noexcept`).
 
-## Syntaxe des commentaires
+### Tags de commentaires reconnus
 
-La documentation est extraite des commentaires **Doxygen‑style** :
+`@brief` · `@param` · `@tparam` · `@return` / `@retval` · `@throws` ·
+`@example` / `@code … @endcode` · `@note` · `@warning` · `@see` · `@since` ·
+`@deprecated` · `@author` · `@date` · `@complexity`.
 
-- Blocs : `/** ... */`
-- Lignes : `/// ...`
-
-Tags supportés :
-- `@brief` : description courte
-- `@param` : paramètre de fonction
-- `@tparam` : paramètre template
-- `@return`, `@retval` : valeur de retour
-- `@throws` : exception levée
-- `@example`, `@code ... @endcode` : exemple de code
-- `@note`, `@warning`, `@see` : notes diverses
-- `@since`, `@deprecated` : versions
-- `@author`, `@date` : métadonnées
-
-Exemple :
+### Exemples de commentaires
 
 ```cpp
 /**
- * @brief Calcule la somme de deux entiers.
- * @param a premier entier
- * @param b second entier
- * @return a + b
+ * @brief Additionne deux nombres.
+ * @param a Première valeur
+ * @param b Seconde valeur
+ * @return Somme des valeurs
+ * @note Complexité O(1)
  */
-int add(int a, int b);
+int Add(int a, int b);
+
+/// @brief Retourne la version du moteur
+/// @return Chaîne de version
+const char* GetEngineVersion();
 ```
 
-## Structure générée
+### Structure de sortie
 
-Après extraction, vous obtenez une arborescence :
-
-```
+```text
 docs/
-  MonProjet/
-    markdown/
-      index.md
-      api.md
-      search.md
-      stats.md
-      files/
-      namespaces/
-      types/
+└── MonProjet/
+    └── markdown/
+        ├── index.md
+        ├── api.md
+        ├── search.md
+        ├── stats.md
+        ├── files/
+        ├── namespaces/
+        └── types/
 ```
 
-Le fichier `index.md` est la page d'accueil de la documentation.
+### Outils optionnels
 
-## Utilisation typique
+- `pandoc` — conversion Markdown → PDF.
+- Modules Python `markdown`, `pygments` — coloration syntaxique (extra
+  `pip install jenga[docs]`).
+
+### Note
+
+Les options `--format html|pdf|all` existent côté CLI, mais la génération
+réellement aboutie dans le code actuel est la **sortie Markdown**.
+
+---
+
+## English
+
+The `jenga docs` command extracts API documentation from C/C++ code
+(signatures + Doxygen-style comments).
+
+### Main commands
 
 ```bash
-jenga docs extract --format markdown --output docs/monprojet
-jenga docs stats --project MonProjet --json
+jenga docs extract
+jenga docs extract --project MyProject --include-private --verbose
+jenga docs list
+jenga docs stats
+jenga docs clean
 ```
+
+### Extracted elements
+
+Classes, structs, enums, unions, functions, methods, variables, macros — with
+their parameters, return types, exceptions and modifiers (`const`, `static`,
+`virtual`, `override`, `inline`, `constexpr`, `noexcept`).
+
+### Recognized comment tags
+
+`@brief` · `@param` · `@tparam` · `@return` / `@retval` · `@throws` ·
+`@example` / `@code … @endcode` · `@note` · `@warning` · `@see` · `@since` ·
+`@deprecated` · `@author` · `@date` · `@complexity`.
+
+### Comment examples
+
+```cpp
+/**
+ * @brief Adds two numbers.
+ * @param a First value
+ * @param b Second value
+ * @return Sum of the values
+ * @note O(1) complexity
+ */
+int Add(int a, int b);
+
+/// @brief Returns the engine version
+/// @return Version string
+const char* GetEngineVersion();
+```
+
+### Output structure
+
+```text
+docs/
+└── MyProject/
+    └── markdown/
+        ├── index.md
+        ├── api.md
+        ├── search.md
+        ├── stats.md
+        ├── files/
+        ├── namespaces/
+        └── types/
+```
+
+### Optional tools
+
+- `pandoc` — Markdown → PDF conversion.
+- Python modules `markdown`, `pygments` — syntax highlighting (extra
+  `pip install jenga[docs]`).
+
+### Note
+
+The `--format html|pdf|all` options exist in the CLI, but the fully implemented
+output in the current code is **Markdown**.

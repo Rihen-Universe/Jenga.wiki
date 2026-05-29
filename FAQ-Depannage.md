@@ -1,64 +1,144 @@
-## FAQ-Depannage
+# FAQ / Dépannage — FAQ / Troubleshooting
 
-# FAQ / Dépannage
+**Langues / Languages :** [Français](#français) · [English](#english)
 
-## Questions fréquentes
+---
 
-### Q : Jenga ne trouve pas le compilateur.
+## Français
 
-**R** : Vérifiez que le compilateur est installé et accessible dans le PATH. Vous pouvez spécifier un chemin explicite dans une toolchain personnalisée.
+### `No .jenga workspace file found`
 
-### Q : Erreur "Circular dependency detected".
+Vous exécutez une commande dans un dossier sans fichier workspace.
 
-**R** : Vos projets s'importent mutuellement. Utilisez `jenga info --verbose` pour visualiser les dépendances et refactorisez pour éliminer le cycle.
+```bash
+jenga workspace MonWorkspace
+# ou préciser le fichier :
+jenga build --jenga-file ./MonWorkspace.jenga
+```
 
-### Q : Comment accélérer les builds ?
+### `Project 'X' not found`
 
-**R** :
-- Utilisez le cache (activé par défaut).
-- Activez les précompiled headers (`pchheader`).
-- Compilez en parallèle (automatique).
-- Utilisez la commande `watch` pour les builds incrémentaux.
+Le nom du projet n'existe pas dans le workspace chargé. Vérifiez le nom exact
+dans le `.jenga` et le bon fichier workspace.
 
-### Q : La commande `jenga docs` ne génère que du Markdown.
+### `Toolchain 'X' not defined`
 
-**R** : C'est normal pour l'instant. Les formats HTML et PDF sont en cours de développement.
+Vous appelez `usetoolchain("X")` sans l'avoir déclaré.
 
-### Q : Comment cross-compiler pour Linux depuis Windows ?
+- Déclarez `with toolchain("X", "..."):` dans le workspace, **ou**
+- ajoutez `RegisterJengaGlobalToolchains()` pour la détection auto, **ou**
+- enregistrez une toolchain globale : `jenga install toolchain install ...`.
 
-**R** : Utilisez une toolchain Clang avec le flag `--target=x86_64-unknown-linux-gnu` et éventuellement un sysroot. Voir l'exemple `14_cross_compile`.
+### Build lent ou incohérent
 
-### Q : Android build échoue avec "NDK not found".
+```bash
+jenga clean --all
+jenga build --no-cache --no-daemon --verbose
+```
 
-**R** : Définissez les variables d'environnement `ANDROID_SDK_ROOT` et `ANDROID_NDK_HOME`, ou utilisez `androidsdkpath()` et `androidndkpath()` dans votre `.jenga`.
+### Android SDK / NDK introuvable
 
-### Q : Comment inclure des bibliothèques externes ?
+Vérifiez `ANDROID_SDK_ROOT` / `ANDROID_NDK_ROOT`, ou en DSL :
 
-**R** : Utilisez `include("chemin/vers/fichier.jenga")` pour importer les projets externes, puis `links(["NomProjet"])` pour les lier.
+```python
+androidsdkpath("..."); androidndkpath("...")
+```
 
-### Q : Puis‑je générer un projet Visual Studio ?
+### Tests qui ne se lancent pas
 
-**R** : Oui, avec `jenga gen vs2022`. Les générateurs CMake, Makefile et Xcode sont également disponibles.
+Vérifiez la présence de `with unitest() as u: u.Precompiled()`, d'un bloc
+`with test():` imbriqué dans un `project()`, et l'existence des fichiers
+`testfiles([...])`.
 
-### Q : Les tests unitaires ne compilent pas.
+### Débogage : « no debugger found »
 
-**R** : Assurez‑vous d'avoir configuré `unitest()` dans votre workspace. Vérifiez que les fichiers de test incluent bien `<Unitest/Unitest.h>`.
+`jenga gdb` nécessite GDB (ou LLDB). Installez-le :
+- Windows (MSYS2/UCRT64) : `pacman -S mingw-w64-ucrt-x86_64-gdb`
+- Linux : `sudo apt install gdb`
+- macOS : `xcode-select --install` (LLDB inclus).
 
-## Erreurs courantes
+### L'app ne reçoit pas de connexions réseau (LAN)
 
-### `ERROR: Cannot find .jenga file`
-Vous n'êtes pas dans le répertoire contenant le fichier `.jenga` ou vous devez spécifier `--jenga-file`.
+Ajoutez `networkenabled(True)` (ou `firewallrule(...)`) au projet et
+re-packagez : la règle de pare-feu est créée à l'installation. Voir
+[Réseau et Pare-feu](Reseau-et-Pare-feu.md).
 
-### `LINK : fatal error LNK1104: cannot open file 'kernel32.lib'`
-Sous Windows, MSVC n'est pas correctement configuré. Lancez `jenga` depuis l'invite de commandes développeur Visual Studio.
+### Génération docs vide
 
-### `undefined reference to 'main'`
-Votre projet est de type `consoleapp()` mais vous n'avez pas de fonction `main`. Ajoutez-la ou changez le type de projet.
+Vérifiez la présence de commentaires Doxygen / `///`, des sources dans `src/` et
+`include/`, puis `jenga docs extract --verbose`.
 
-## Support
+### `command not found: jenga`
 
-- [Documentation en ligne](https://github.com/RihenUniverse/Jenga/wiki)
-- [Rapporter un bug](https://github.com/RihenUniverse/Jenga/issues)
-- [Discussions](https://github.com/RihenUniverse/Jenga/discussions)
+Le dossier `Scripts` (Windows) ou `~/.local/bin` (Linux) de pip n'est pas dans le
+PATH. Ajoutez-le, ou lancez `python -m Jenga ...`.
 
-Pour toute question, n'hésitez pas à ouvrir une issue ou à participer aux discussions GitHub.
+---
+
+## English
+
+### `No .jenga workspace file found`
+
+You ran a command in a folder without a workspace file.
+
+```bash
+jenga workspace MyWorkspace
+# or point to the file:
+jenga build --jenga-file ./MyWorkspace.jenga
+```
+
+### `Project 'X' not found`
+
+The project name doesn't exist in the loaded workspace. Check the exact name in
+the `.jenga` and the right workspace file.
+
+### `Toolchain 'X' not defined`
+
+You call `usetoolchain("X")` without declaring it.
+
+- Declare `with toolchain("X", "..."):` in the workspace, **or**
+- add `RegisterJengaGlobalToolchains()` for auto-detection, **or**
+- register a global toolchain: `jenga install toolchain install ...`.
+
+### Slow or inconsistent build
+
+```bash
+jenga clean --all
+jenga build --no-cache --no-daemon --verbose
+```
+
+### Android SDK / NDK not found
+
+Check `ANDROID_SDK_ROOT` / `ANDROID_NDK_ROOT`, or in DSL:
+
+```python
+androidsdkpath("..."); androidndkpath("...")
+```
+
+### Tests don't run
+
+Ensure `with unitest() as u: u.Precompiled()` is present, a `with test():`
+block is nested inside a `project()`, and the `testfiles([...])` exist.
+
+### Debugging: "no debugger found"
+
+`jenga gdb` needs GDB (or LLDB). Install it:
+- Windows (MSYS2/UCRT64): `pacman -S mingw-w64-ucrt-x86_64-gdb`
+- Linux: `sudo apt install gdb`
+- macOS: `xcode-select --install` (LLDB included).
+
+### The app doesn't receive network (LAN) connections
+
+Add `networkenabled(True)` (or `firewallrule(...)`) to the project and re-package:
+the firewall rule is created at install time. See
+[Networking & Firewall](Reseau-et-Pare-feu.md).
+
+### Empty documentation output
+
+Ensure Doxygen `///` comments exist, sources are under `src/` and `include/`,
+then run `jenga docs extract --verbose`.
+
+### `command not found: jenga`
+
+pip's `Scripts` dir (Windows) or `~/.local/bin` (Linux) isn't on PATH. Add it, or
+run `python -m Jenga ...`.
