@@ -43,18 +43,18 @@ fichiers projet intermédiaires.
 
 | Page | Contenu |
 |------|---------|
-| [Installation](Installation.md) | Installer Jenga via pip ou depuis les sources |
-| [Premier Workspace](Premier-Workspace.md) | Créer son premier projet pas à pas |
-| [Commandes CLI](Commandes-CLI.md) | Référence des 24 commandes `jenga` |
-| [DSL Reference](DSL-Reference.md) | Toutes les fonctions DSL `.jenga` |
-| [Toolchains et Sysroots](Toolchains-et-Sysroots.md) | Détection, cross-compilation, toolchains custom |
-| [Tests Unitest](Tests-Unitest.md) | Framework de tests C++ intégré |
-| [Documentation Automatique](Documentation-Automatique.md) | `jenga docs` (Doxygen → MD/HTML/PDF) |
-| [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication.md) | Créer et distribuer des packages |
-| [Réseau et Pare-feu](Reseau-et-Pare-feu.md) | Permissions réseau multi-plateforme |
-| [HarmonyOS / OpenHarmony](HarmonyOS.md) | Build et packaging HAP |
-| [Exemples](Exemples.md) | 27 exemples prêts à compiler |
-| [FAQ / Dépannage](FAQ-Depannage.md) | Problèmes courants et solutions |
+| [Installation](Installation) | Installer Jenga via pip ou depuis les sources |
+| [Premier Workspace](Premier-Workspace) | Créer son premier projet pas à pas |
+| [Commandes CLI](Commandes-CLI) | Référence des 24 commandes `jenga` |
+| [DSL Reference](DSL-Reference) | Toutes les fonctions DSL `.jenga` |
+| [Toolchains et Sysroots](Toolchains-et-Sysroots) | Détection, cross-compilation, toolchains custom |
+| [Tests Unitest](Tests-Unitest) | Framework de tests C++ intégré |
+| [Documentation Automatique](Documentation-Automatique) | `jenga docs` (Doxygen → MD/HTML/PDF) |
+| [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication) | Créer et distribuer des packages |
+| [Réseau et Pare-feu](Reseau-et-Pare-feu) | Permissions réseau multi-plateforme |
+| [HarmonyOS / OpenHarmony](HarmonyOS) | Build et packaging HAP |
+| [Exemples](Exemples) | 27 exemples prêts à compiler |
+| [FAQ / Dépannage](FAQ-Depannage) | Problèmes courants et solutions |
 
 ### Démarrage en 30 secondes
 
@@ -106,18 +106,18 @@ files.
 
 | Page | Content |
 |------|---------|
-| [Installation](Installation.md) | Install Jenga via pip or from source |
-| [First Workspace](Premier-Workspace.md) | Create your first project step by step |
-| [CLI Commands](Commandes-CLI.md) | Reference for the 24 `jenga` commands |
-| [DSL Reference](DSL-Reference.md) | All `.jenga` DSL functions |
-| [Toolchains & Sysroots](Toolchains-et-Sysroots.md) | Detection, cross-compilation, custom toolchains |
-| [Unitest Tests](Tests-Unitest.md) | Built-in C++ testing framework |
-| [Automatic Documentation](Documentation-Automatique.md) | `jenga docs` (Doxygen → MD/HTML/PDF) |
-| [Packaging, Deployment, Publishing](Packaging-Deploiement-Publication.md) | Build and distribute packages |
-| [Networking & Firewall](Reseau-et-Pare-feu.md) | Cross-platform network permissions |
-| [HarmonyOS / OpenHarmony](HarmonyOS.md) | HAP build and packaging |
-| [Examples](Exemples.md) | 27 ready-to-build examples |
-| [FAQ / Troubleshooting](FAQ-Depannage.md) | Common issues and fixes |
+| [Installation](Installation) | Install Jenga via pip or from source |
+| [First Workspace](Premier-Workspace) | Create your first project step by step |
+| [CLI Commands](Commandes-CLI) | Reference for the 24 `jenga` commands |
+| [DSL Reference](DSL-Reference) | All `.jenga` DSL functions |
+| [Toolchains & Sysroots](Toolchains-et-Sysroots) | Detection, cross-compilation, custom toolchains |
+| [Unitest Tests](Tests-Unitest) | Built-in C++ testing framework |
+| [Automatic Documentation](Documentation-Automatique) | `jenga docs` (Doxygen → MD/HTML/PDF) |
+| [Packaging, Deployment, Publishing](Packaging-Deploiement-Publication) | Build and distribute packages |
+| [Networking & Firewall](Reseau-et-Pare-feu) | Cross-platform network permissions |
+| [HarmonyOS / OpenHarmony](HarmonyOS) | HAP build and packaging |
+| [Examples](Exemples) | 27 ready-to-build examples |
+| [FAQ / Troubleshooting](FAQ-Depannage) | Common issues and fixes |
 
 ### 30-second quick start
 

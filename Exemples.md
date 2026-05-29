@@ -90,9 +90,9 @@ wayland/headless) et `windows-runtime` (desktop/uwp).
 
 ### Fichiers de synthèse
 
-- [`exemples.md`](../../Exemples/exemples.md) — doc détaillée des exemples.
-- [`toolchains_by_example.md`](../../Exemples/toolchains_by_example.md) — toolchains recommandées par exemple.
-- [`toolchains_cross_platform_templates.md`](../../Exemples/toolchains_cross_platform_templates.md) — templates Zig/Emscripten/NDK/HarmonyOS/Xbox.
+- [`exemples.md`](../../Exemples/exemples) — doc détaillée des exemples.
+- [`toolchains_by_example.md`](../../Exemples/toolchains_by_example) — toolchains recommandées par exemple.
+- [`toolchains_cross_platform_templates.md`](../../Exemples/toolchains_cross_platform_templates) — templates Zig/Emscripten/NDK/HarmonyOS/Xbox.
 
 ---
 
@@ -175,6 +175,6 @@ Windows runtime (desktop/uwp).
 
 ### Summary files
 
-- [`exemples.md`](../../Exemples/exemples.md) — detailed example docs.
-- [`toolchains_by_example.md`](../../Exemples/toolchains_by_example.md) — recommended toolchains per example.
-- [`toolchains_cross_platform_templates.md`](../../Exemples/toolchains_cross_platform_templates.md) — Zig/Emscripten/NDK/HarmonyOS/Xbox templates.
+- [`exemples.md`](../../Exemples/exemples) — detailed example docs.
+- [`toolchains_by_example.md`](../../Exemples/toolchains_by_example) — recommended toolchains per example.
+- [`toolchains_cross_platform_templates.md`](../../Exemples/toolchains_cross_platform_templates) — Zig/Emscripten/NDK/HarmonyOS/Xbox templates.

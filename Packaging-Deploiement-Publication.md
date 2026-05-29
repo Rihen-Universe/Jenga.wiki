@@ -51,7 +51,7 @@ Le packaging configure automatiquement le pare-feu et les permissions réseau su
 **toutes** les plateformes via `networkenabled()` / `firewallrule()` :
 MSI (WiX 3 **et** 4), EXE (Inno), DEB (postinst/postrm), PKG (socketfilterfw),
 APK/AAB (manifest), HAP (module.json5), IPA (Info.plist).
-Voir [Réseau et Pare-feu](Reseau-et-Pare-feu.md).
+Voir [Réseau et Pare-feu](Reseau-et-Pare-feu).
 
 ### 4. Signature
 
@@ -134,7 +134,7 @@ Packaging automatically configures the firewall and network permissions on
 **every** platform via `networkenabled()` / `firewallrule()`:
 MSI (WiX 3 **and** 4), EXE (Inno), DEB (postinst/postrm), PKG (socketfilterfw),
 APK/AAB (manifest), HAP (module.json5), IPA (Info.plist).
-See [Networking & Firewall](Reseau-et-Pare-feu.md).
+See [Networking & Firewall](Reseau-et-Pare-feu).
 
 ### 4. Signing
 

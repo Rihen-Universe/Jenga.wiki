@@ -60,7 +60,7 @@ pip install --upgrade jenga
 | `No .jenga workspace file found` | Aucun workspace dans le dossier courant | `jenga workspace MonWorkspace` |
 | `keytool not found` (Android) | JDK absent du PATH | Installer le JDK 17, vérifier `keytool -help` |
 | `command not found: jenga` | Le dossier Scripts de pip n'est pas dans le PATH | Ajouter `.../Scripts` (Windows) ou `~/.local/bin` (Linux) au PATH |
-| `Toolchain not found` | SDK/compilateur non détecté | Voir [Toolchains et Sysroots](Toolchains-et-Sysroots.md) |
+| `Toolchain not found` | SDK/compilateur non détecté | Voir [Toolchains et Sysroots](Toolchains-et-Sysroots) |
 
 ---
 
@@ -120,4 +120,4 @@ pip install --upgrade jenga
 | `No .jenga workspace file found` | No workspace in the current folder | `jenga workspace MyWorkspace` |
 | `keytool not found` (Android) | JDK missing from PATH | Install JDK 17, check `keytool -help` |
 | `command not found: jenga` | pip Scripts dir not on PATH | Add `.../Scripts` (Windows) or `~/.local/bin` (Linux) to PATH |
-| `Toolchain not found` | SDK/compiler not detected | See [Toolchains & Sysroots](Toolchains-et-Sysroots.md) |
+| `Toolchain not found` | SDK/compiler not detected | See [Toolchains & Sysroots](Toolchains-et-Sysroots) |

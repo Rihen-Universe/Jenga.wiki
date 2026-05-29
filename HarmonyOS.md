@@ -151,7 +151,7 @@ with project("MyApp"):
 > la même déclaration produit les règles `netsh` (Windows), `socketfilterfw`
 > (macOS), `ufw/iptables` (Linux DEB), les `uses-permission` (Android) et les
 > `requestPermissions` (HarmonyOS). Voir
-> [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication.md).
+> [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication).
 
 ---
 
@@ -297,7 +297,7 @@ harmonypermissions(["ohos.permission.CAMERA", "ohos.permission.MICROPHONE"])
 ```
 
 The cross-platform network DSL is shared — see
-[Networking & Firewall](Reseau-et-Pare-feu.md).
+[Networking & Firewall](Reseau-et-Pare-feu).
 
 ### 6. What Jenga generates
 

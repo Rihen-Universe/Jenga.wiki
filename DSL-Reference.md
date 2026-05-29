@@ -140,7 +140,7 @@ packaging) · `embedresources(resources)`.
 `harmonyversioncode` · `harmonyversionname` · `harmonysign` · `harmonycertfile` ·
 `harmonyprofile` · `harmonykeystore` · `harmonykeyalias` · `harmonykeypwd` ·
 `harmonyappicon` · `harmonyresources` · `harmonyassets` · `harmonypermissions` ·
-`harmonyets`. Voir [HarmonyOS](HarmonyOS.md).
+`harmonyets`. Voir [HarmonyOS](HarmonyOS).
 
 ### Xbox
 
@@ -162,12 +162,12 @@ packaging) · `embedresources(resources)`.
 
 `networkenabled(bool)` · `firewallrule(name, direction, action, protocol, ports, profiles, programOverride)` ·
 `networkusagedescription(text)` · `bonjourservices(list)` ·
-`iosallowarbitraryloads(bool)`. Voir [Réseau et Pare-feu](Reseau-et-Pare-feu.md).
+`iosallowarbitraryloads(bool)`. Voir [Réseau et Pare-feu](Reseau-et-Pare-feu).
 
 ### Tests
 
 `testoptions(opts)` · `testfiles(patterns)` · `testmainfile(f)` ·
-`testmaintemplate(tmpl)`. Voir [Tests Unitest](Tests-Unitest.md).
+`testmaintemplate(tmpl)`. Voir [Tests Unitest](Tests-Unitest).
 
 ### Enums
 
@@ -324,7 +324,7 @@ packaging) · `embedresources(resources)`.
 
 Same function families as the French section above — every `android*`, `ios*`/
 `tvos*`/`watchos*`/`ipados*`/`visionos*`, `emscripten*`, `harmony*` and `xbox*`
-function is available. See [HarmonyOS](HarmonyOS.md).
+function is available. See [HarmonyOS](HarmonyOS).
 
 ### Icons (cross-platform)
 
@@ -340,12 +340,12 @@ function is available. See [HarmonyOS](HarmonyOS.md).
 
 `networkenabled(bool)` · `firewallrule(name, direction, action, protocol, ports, profiles, programOverride)` ·
 `networkusagedescription(text)` · `bonjourservices(list)` ·
-`iosallowarbitraryloads(bool)`. See [Networking & Firewall](Reseau-et-Pare-feu.md).
+`iosallowarbitraryloads(bool)`. See [Networking & Firewall](Reseau-et-Pare-feu).
 
 ### Tests
 
 `testoptions(opts)` · `testfiles(patterns)` · `testmainfile(f)` ·
-`testmaintemplate(tmpl)`. See [Unitest Tests](Tests-Unitest.md).
+`testmaintemplate(tmpl)`. See [Unitest Tests](Tests-Unitest).
 
 ### Enums
 

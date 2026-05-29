@@ -95,7 +95,7 @@ with workspace("DemoWorkspace"):
 
 > Pour la cross-compilation et la détection automatique des toolchains, ajoutez
 > `RegisterJengaGlobalToolchains()` au début du workspace (voir
-> [Toolchains et Sysroots](Toolchains-et-Sysroots.md)).
+> [Toolchains et Sysroots](Toolchains-et-Sysroots)).
 
 ### 5. Compiler, exécuter, déboguer
 
@@ -116,8 +116,8 @@ jenga file DemoApp --link pthread          # ajoute une lib
 jenga file DemoApp --def APP_VERSION=1     # ajoute un define
 ```
 
-Voir aussi : [Commandes CLI](Commandes-CLI.md) · [DSL Reference](DSL-Reference.md) ·
-[Exemples](Exemples.md).
+Voir aussi : [Commandes CLI](Commandes-CLI) · [DSL Reference](DSL-Reference) ·
+[Exemples](Exemples).
 
 ---
 
@@ -212,7 +212,7 @@ with workspace("DemoWorkspace"):
 
 > For cross-compilation and automatic toolchain detection, add
 > `RegisterJengaGlobalToolchains()` at the top of the workspace (see
-> [Toolchains & Sysroots](Toolchains-et-Sysroots.md)).
+> [Toolchains & Sysroots](Toolchains-et-Sysroots)).
 
 ### 5. Build, run, debug
 
@@ -233,5 +233,5 @@ jenga file DemoApp --link pthread          # add a library
 jenga file DemoApp --def APP_VERSION=1     # add a define
 ```
 
-See also: [CLI Commands](Commandes-CLI.md) · [DSL Reference](DSL-Reference.md) ·
-[Examples](Exemples.md).
+See also: [CLI Commands](Commandes-CLI) · [DSL Reference](DSL-Reference) ·
+[Examples](Exemples).

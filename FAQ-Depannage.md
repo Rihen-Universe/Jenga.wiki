@@ -61,7 +61,7 @@ Vérifiez la présence de `with unitest() as u: u.Precompiled()`, d'un bloc
 
 Ajoutez `networkenabled(True)` (ou `firewallrule(...)`) au projet et
 re-packagez : la règle de pare-feu est créée à l'installation. Voir
-[Réseau et Pare-feu](Reseau-et-Pare-feu.md).
+[Réseau et Pare-feu](Reseau-et-Pare-feu).
 
 ### Génération docs vide
 
@@ -131,7 +131,7 @@ block is nested inside a `project()`, and the `testfiles([...])` exist.
 
 Add `networkenabled(True)` (or `firewallrule(...)`) to the project and re-package:
 the firewall rule is created at install time. See
-[Networking & Firewall](Reseau-et-Pare-feu.md).
+[Networking & Firewall](Reseau-et-Pare-feu).
 
 ### Empty documentation output
 
