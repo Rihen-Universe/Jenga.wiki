@@ -2,6 +2,7 @@
 
 - [Home](Home)
 - [Installation](Installation)
+- [Installation des outils / Tools Installation](Installation-des-Outils)
 - [Premier Workspace / First Workspace](Premier-Workspace)
 - [Commandes CLI / CLI Commands](Commandes-CLI)
 - [DSL Reference](DSL-Reference)
