@@ -1,3 +1,4 @@
+<!-- AUTEUR : TEUGUIA TADJUIDJE Rodolf Séderis — Rihen -->
 # DSL Reference
 
 **Langues / Languages :** [Français](#français) · [English](#english)
@@ -57,9 +58,19 @@ with workspace("GameWorkspace"):
 
 `configurations(list)` · `targetoses(list)` · `targetarchs(list)` ·
 `targetos(x)` · `targetarch(x)` · `platform(x)` · `architecture(x)` ·
-`startproject(name)` · `disableunittestcompilation(bool)` / `dutc(bool)` ·
-`disableunittestexecution(bool)` / `dute(bool)` · `newoption(...)` (option CLI
-custom, style Premake).
+`startproject(name)` · `disableunittestcompilation(bool, allow=[...])` /
+`dutc(bool, allow=[...])` · `disableunittestexecution(bool, allow=[...])` /
+`dute(bool, allow=[...])` · `newoption(...)` (option CLI custom, style Premake).
+
+`allow` _(2.5.0+)_ : liste blanche de suites (`<Projet>_Tests`) qui **échappent**
+à la politique posée ; deux listes distinctes pour deux politiques distinctes ;
+un nom inconnu est une erreur à la fermeture du bloc `workspace`. Détail et
+exemple : [Tests Unitest §5](Tests-Unitest).
+
+```python
+dutc(enable=True, allow=["NKCore_Tests", "NKMath_Tests"])   # seuls ceux-ci se compilent
+dute(enable=True, allow=["NKCore_Tests"])                   # seul celui-ci se lance
+```
 
 ### Config partagée — `useconfig` _(2.0.5+)_
 
@@ -219,7 +230,9 @@ exe autonome sans DLL runtime ; défaut projet = dynamique) ·
 ### Tests
 
 `testoptions(opts)` · `testfiles(patterns)` · `testmainfile(f)` ·
-`testmaintemplate(tmpl)`. Voir [Tests Unitest](Tests-Unitest).
+`testmaintemplate(tmpl)` · `testownmain()` _(2.6.0+ : la suite fournit son
+`main()`, Jenga n'en génère pas ; deux `main()` dans une suite sont refusés)_.
+Voir [Tests Unitest](Tests-Unitest).
 
 ### Enums
 
@@ -259,6 +272,15 @@ with filter("options:with-sdl3"): links(["SDL3"])
 
 Préfixes : `system:` `config:` `arch:` `options:` `action:`.
 Opérateurs : `&&` (ET), `||` (OU), `!` (NON), espace = ET implicite.
+
+### Portée des mots _(2.6.1+)_
+
+Un mot du DSL écrit **hors de sa portée** — `files()` hors de tout projet,
+`testfiles()` hors d'un `test()`, `ldflags()` hors projet et hors toolchain —
+est **refusé en nommant le mot et la ligne** du `.jenga`, au lieu d'être ignoré
+en silence : `'files()' used outside any project block (at …/Core.jenga:12)`.
+Le bloc `test()` rend le projet courant en sortant ; plusieurs `test("Sub")`
+par projet donnent plusieurs suites (voir [Tests Unitest](Tests-Unitest)).
 
 ### Bonnes pratiques
 
@@ -320,9 +342,19 @@ with workspace("GameWorkspace"):
 
 `configurations(list)` · `targetoses(list)` · `targetarchs(list)` ·
 `targetos(x)` · `targetarch(x)` · `platform(x)` · `architecture(x)` ·
-`startproject(name)` · `disableunittestcompilation(bool)` / `dutc(bool)` ·
-`disableunittestexecution(bool)` / `dute(bool)` · `newoption(...)` (custom CLI
-option, Premake-style).
+`startproject(name)` · `disableunittestcompilation(bool, allow=[...])` /
+`dutc(bool, allow=[...])` · `disableunittestexecution(bool, allow=[...])` /
+`dute(bool, allow=[...])` · `newoption(...)` (custom CLI option, Premake-style).
+
+`allow` _(2.5.0+)_: allow list of suites (`<Project>_Tests`) that **escape** the
+policy; two distinct lists for two distinct policies; an unknown name is an
+error when the `workspace` block closes. Details and example:
+[Unitest Tests §5](Tests-Unitest).
+
+```python
+dutc(enable=True, allow=["NKCore_Tests", "NKMath_Tests"])   # only these compile
+dute(enable=True, allow=["NKCore_Tests"])                   # only this one runs
+```
 
 ### Shared config — `useconfig` _(2.0.5+)_
 
@@ -445,7 +477,9 @@ function is available. See [HarmonyOS](HarmonyOS).
 ### Tests
 
 `testoptions(opts)` · `testfiles(patterns)` · `testmainfile(f)` ·
-`testmaintemplate(tmpl)`. See [Unitest Tests](Tests-Unitest).
+`testmaintemplate(tmpl)` · `testownmain()` _(2.6.0+: the suite provides its
+own `main()`, Jenga generates none; two `main()` in one suite are refused)_.
+See [Unitest Tests](Tests-Unitest).
 
 ### Enums
 
@@ -476,6 +510,16 @@ with filter("options:with-sdl3"): links(["SDL3"])
 
 Prefixes: `system:` `config:` `arch:` `options:` `action:`.
 Operators: `&&` (AND), `||` (OR), `!` (NOT), whitespace = implicit AND.
+
+### Word scope _(2.6.1+)_
+
+A DSL word written **outside its scope** — `files()` outside any project,
+`testfiles()` outside a `test()`, `ldflags()` outside both project and
+toolchain — is **refused naming the word and the line** of the `.jenga`,
+instead of being silently ignored: `'files()' used outside any project block
+(at …/Core.jenga:12)`. The `test()` block restores the current project on exit;
+several `test("Sub")` per project give several suites (see
+[Unitest Tests](Tests-Unitest)).
 
 ### Best practices
 
