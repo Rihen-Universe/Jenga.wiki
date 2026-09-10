@@ -11,6 +11,7 @@
 - [Tests Unitest / Unitest Tests](Tests-Unitest)
 - [Documentation Automatique / Automatic Documentation](Documentation-Automatique)
 - [Packaging, Déploiement, Publication](Packaging-Deploiement-Publication)
+- [Signature des applications / Code signing](Signature-Applications)
 - [Réseau et Pare-feu / Networking & Firewall](Reseau-et-Pare-feu)
 - [HarmonyOS / OpenHarmony](HarmonyOS)
 - [Exemples / Examples](Exemples)
